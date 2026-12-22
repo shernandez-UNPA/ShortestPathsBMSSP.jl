@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-7141-3051"
     email: "shernandez@uarg.unpa.edu.ar"
 version: "1.0.0"
+doi: "10.5281/zenodo.25527704"
 date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/shernandez-UNPA/ShortestPathsBMSSP.jl"

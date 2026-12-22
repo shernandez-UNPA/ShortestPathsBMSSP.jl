@@ -1,5 +1,7 @@
 # ShortestPathsBMSSP.jl
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25527704.svg)](https://doi.org/10.5281/zenodo.25527704)
+
 Code and data for the paper
 
 > S. Hernández. *Can the Gap Be Closed? An Experimental Study of the Duan et al.
@@ -101,6 +103,14 @@ analisis_*.py   analysis scripts
 correr_*.bat    batch files used to run the experiments on Windows
 README.es.md    previous Spanish README with development notes
 ```
+
+## How to cite
+
+If you use this code or data, please cite the paper and the archived software:
+
+> S. Hernández. *ShortestPathsBMSSP.jl: code and data for an experimental study of
+> the Duan et al. shortest-path algorithm against engineered Dijkstra.* Zenodo,
+> version v1.0.0, 2026. doi:[10.5281/zenodo.25527704](https://doi.org/10.5281/zenodo.25527704)
 
 ## License and attribution
 
