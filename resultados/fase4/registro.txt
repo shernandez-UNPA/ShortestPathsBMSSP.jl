@@ -1,0 +1,18 @@
+==== Inicio dom 20/12/2026 21:33:00,81 ==== 
+---- d3int tramo A 1K-1M vertices inicio dom 20/12/2026 21:33:00,81 
+---- d3int tramo A fin dom 20/12/2026 21:49:56,07 
+---- d3int tramo B 2M-8M vertices inicio dom 20/12/2026 21:49:56,07 
+---- d3int tramo B fin dom 20/12/2026 22:43:00,03 
+---- h3int tramo A 1K-1M vertices inicio dom 20/12/2026 22:43:00,03 
+---- h3int tramo A fin dom 20/12/2026 22:58:27,87 
+---- h3int tramo B 2M-8M vertices inicio dom 20/12/2026 22:58:27,87 
+---- h3int tramo B fin dom 20/12/2026 23:51:55,40 
+---- gridR tramo A 1K-1M vertices inicio dom 20/12/2026 23:51:55,41 
+---- gridR tramo A fin lun 21/12/2026  0:01:20,97 
+---- gridR tramo B 2M-8M vertices inicio lun 21/12/2026  0:01:20,97 
+---- gridR tramo B fin lun 21/12/2026  0:36:29,91 
+---- gridED tramo A 1K-1M vertices inicio lun 21/12/2026  0:36:29,91 
+---- gridED tramo A fin lun 21/12/2026  0:43:31,31 
+---- gridED tramo B 2M-8M vertices inicio lun 21/12/2026  0:43:31,31 
+---- gridED tramo B fin lun 21/12/2026  1:12:09,24 
+==== Fin lun 21/12/2026  1:12:09,24 ==== 

@@ -1,0 +1,18 @@
+{
+  "title": "ShortestPathsBMSSP.jl: code and data for an experimental study of the Duan et al. shortest-path algorithm against engineered Dijkstra",
+  "upload_type": "software",
+  "description": "Julia implementations of six Dijkstra variants and of the BMSSP algorithm of Duan, Mao, Mao, Shu and Yin (STOC 2025): a faithful port of the reference C++ implementation (BM-WC), an engineered variant (BM-Opt) and a parameter-tuned configuration (BM-Tuned). Includes instance generators, benchmark harnesses, raw measurements (more than 80,000 timed runs) and analysis scripts.",
+  "creators": [
+    {
+      "name": "Hernández, Sebastián",
+      "affiliation": "Universidad Nacional de la Patagonia Austral",
+      "orcid": "0009-0001-7141-3051"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["shortest paths", "Dijkstra", "BMSSP", "algorithm engineering", "experimental algorithmics", "Julia"],
+  "related_identifiers": [
+    {"identifier": "10.48550/arXiv.2504.17033", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.48550/arXiv.2511.03007", "relation": "references", "scheme": "doi"}
+  ]
+}

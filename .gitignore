@@ -1,0 +1,13 @@
+# Uncompressed road networks (the .gr.gz files are versioned)
+instancias/*.gr
+# Scratch files
+prueba.csv
+*.png.tmp
+# Intermediate files written by the analysis scripts
+todo*.csv
+resumen*.csv
+!resultados/**/resumen*.csv
+# Julia / Python caches
+*.jl.cov
+*.jl.mem
+__pycache__/

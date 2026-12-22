@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "ShortestPathsBMSSP.jl: an experimental study of the Duan et al. shortest-path algorithm against engineered Dijkstra"
+authors:
+  - family-names: "Hernández"
+    given-names: "Sebastián"
+    affiliation: "Universidad Nacional de la Patagonia Austral, Unidad Académica Río Gallegos"
+    orcid: "https://orcid.org/0009-0001-7141-3051"
+    email: "shernandez@uarg.unpa.edu.ar"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/shernandez-UNPA/ShortestPathsBMSSP.jl"
+keywords:
+  - shortest paths
+  - Dijkstra
+  - BMSSP
+  - algorithm engineering
+  - experimental algorithmics
+  - Julia
